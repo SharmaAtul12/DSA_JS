@@ -5,7 +5,7 @@
 **A structured, revision-friendly archive of my daily Data Structures & Algorithms practice — one problem at a time.**
 
 ![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-161-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-167-brightgreen)
 ![Modules](https://img.shields.io/badge/Topic%20Modules-15-blue)
 ![Streak](https://img.shields.io/badge/🔥%20Streak-100%20Days-orange)
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?logo=leetcode&logoColor=white)
@@ -32,8 +32,8 @@ Every folder is a **chapter**. Every file is a **problem I sat with, understood,
 | --- | --- |
 | 🗣️ Language | JavaScript |
 | 📚 Topic Modules | 15 |
-| 🧩 Extra / Interview Sets | 3 |
-| ✅ Problems Solved | **161** |
+| 🧩 Folder Extras / Interview Sets | 21 nested + 14 standalone |
+| ✅ Solution Files | **167** |
 | 🌳 Deepest Topic | Trees (Binary Tree + BST) |
 | 🔥 Latest Milestone | **100-Day Streak** (7 Sep 2026) |
 | 🎯 Now Solving | Numbers → next up: Heaps |
@@ -96,6 +96,19 @@ Every snapshot below is a real checkpoint, saved in the [`Milestones/`](Mileston
 
 ---
 
+## 🧭 Table of Contents
+
+- [Roadmap & Progress](#%EF%B8%8F-roadmap--progress)
+- [Topic Progress](#-topic-progress-at-a-glance)
+- [Patterns & Techniques](#-patterns--techniques-picked-up)
+- [Repository Structure](#-repository-structure)
+- [Detailed Module Index](#-detailed-module-index)
+- [Revision Log](#-revision-log)
+- [Running a Solution](#%EF%B8%8F-running-a-solution)
+- [How to Navigate](#-how-to-navigate)
+
+---
+
 ## 🗺️ Roadmap & Progress
 
 **Completed** ✅ &nbsp;·&nbsp; **In Progress** 🚧 &nbsp;·&nbsp; **Planned** 🔜
@@ -141,9 +154,9 @@ Every snapshot below is a real checkpoint, saved in the [`Milestones/`](Mileston
 | 12 | Binary Tree | 20 | ✅ |
 | 13 | Binary Search Tree (BST) | 5 | ✅ |
 | 14 | Numbers | 1 | ✅ |
-| — | Nested chapter extras | 15 | ✅ |
+| — | Nested chapter extras | 21 | ✅ |
 | — | Extras | 14 | ✅ |
-| | **Total** | **161** | |
+| | **Total** | **167** | |
 
 ---
 
@@ -230,7 +243,16 @@ Folder: [`01-arrays/`](01-arrays/)
 
 </details>
 
-Nested extras: [`extras/01-leetcode3843.js`](01-arrays/extras/01-leetcode3843.js) — count 3-digit even numbers; [`extras/02-leetcode2094.js`](01-arrays/extras/02-leetcode2094.js) — find 3-digit even numbers; [`extras/03-leetcode3550.js`](01-arrays/extras/03-leetcode3550.js) — smallest index with digit sum; [`extras/04-leetcode2778.js`](01-arrays/extras/04-leetcode2778.js) — Sum of Squares of Special Elements. 📝 Reference note: [`extras/indexing-cheatsheet.md`](01-arrays/extras/indexing-cheatsheet.md) — 0-based vs 1-based indexing mental model.
+Nested extras:
+- [`01-leetcode3843.js`](01-arrays/extras/01-leetcode3843.js) — Count the Number of 3-Digit Even Numbers
+- [`02-leetcode2094.js`](01-arrays/extras/02-leetcode2094.js) — Finding 3-Digit Even Numbers
+- [`03-leetcode3550.js`](01-arrays/extras/03-leetcode3550.js) — Smallest Index With Digit Sum Equal to Index
+- [`04-leetcode2778.js`](01-arrays/extras/04-leetcode2778.js) — Sum of Squares of Special Elements
+- [`05-leetcode349.js`](01-arrays/extras/05-leetcode349.js) — Intersection of Two Arrays
+- [`06-leetcode66.js`](01-arrays/extras/06-leetcode66.js) — Plus One
+- [`07-leetcode215.js`](01-arrays/extras/07-leetcode215.js) — Kth Largest Element in an Array
+
+📝 Reference note: [`indexing-cheatsheet.md`](01-arrays/extras/indexing-cheatsheet.md) — 0-based vs 1-based indexing mental model.
 
 <details>
 <summary><b>🔁 02 · Recursion</b> — thinking in subproblems &nbsp;·&nbsp; 8 solved</summary>
@@ -355,7 +377,10 @@ Folder: [`06-Stack-and-Queue/`](06-Stack-and-Queue/)
 
 📝 Extra notes in `Notes/` (`prototype.png`)
 
-Nested extras: [`extras/01-leetcode682.js`](06-Stack-and-Queue/extras/01-leetcode682.js) — Baseball Game; [`extras/02-leetcode844.js`](06-Stack-and-Queue/extras/02-leetcode844.js) — Backspace String Compare.
+Nested extras:
+- [`01-leetcode682.js`](06-Stack-and-Queue/extras/01-leetcode682.js) — Baseball Game
+- [`02-leetcode844.js`](06-Stack-and-Queue/extras/02-leetcode844.js) — Backspace String Compare
+- [`03-leetcode32.js`](06-Stack-and-Queue/extras/03-leetcode32.js) — Longest Valid Parentheses
 
 </details>
 
@@ -488,7 +513,10 @@ Folder: [`12-BinaryTree/`](12-BinaryTree/)
 
 📝 Flow notes (`*-flow.png`, `*-iterative-flow.png`) walk through recursive and iterative traversal approaches.
 
-Nested extra: [`extras/01-leetcode2265.js`](12-BinaryTree/extras/01-leetcode2265.js) — Count Nodes Equal to Average of Subtree.
+Nested extras:
+- [`01-leetcode2265.js`](12-BinaryTree/extras/01-leetcode2265.js) — Count Nodes Equal to Average of Subtree
+- [`02-leetcode958.js`](12-BinaryTree/extras/02-leetcode958.js) — Check Completeness of a Binary Tree
+- [`03-leetcode814.js`](12-BinaryTree/extras/03-leetcode814.js) — Binary Tree Pruning
 
 </details>
 
@@ -552,6 +580,10 @@ Additional solved problems outside the main numbered path — daily challenges a
 Each file is plain JavaScript and runs with [Node.js](https://nodejs.org/):
 
 ```bash
+# clone the repository
+git clone https://github.com/SharmaAtul12/DSA_JS.git
+cd DSA_JS
+
 # from the repo root
 node 12-BinaryTree/20-leetcode662.js
 ```
@@ -566,7 +598,21 @@ Most files include a small driver / sample call at the bottom, plus inline comme
 2. **Read the file name** — prefixed with a solve-order number and the LeetCode problem ID.
 3. **Follow the comments** — most solutions explain the intuition, complexity, and edge cases inline.
 4. **Check the images** — `.png` / `.jpeg` files are hand-drawn notes, flow diagrams, or milestone snapshots.
-5. **Revise fast** — the `DSA-Revision-Sheet.pdf` collects key takeaways in one place.
+5. **Revise fast** — use [`revision.md`](revision.md) for the dated revision tracker or [`DSA-Revision-Sheet.pdf`](DSA-Revision-Sheet.pdf) for key takeaways.
+
+---
+
+## 🔁 Revision Log
+
+The [`revision.md`](revision.md) file tracks repeat solves, including the question, core reminder, and first/second/third revision dates by topic.
+
+Use it for spaced repetition:
+
+1. Solve a problem from this repository.
+2. Revisit it after a short interval.
+3. Record the revision date in the matching topic table.
+
+It is intentionally separate from the README so the progress dashboard stays concise and the revision history stays easy to update.
 
 ---
 
@@ -591,7 +637,7 @@ The roadmap ahead:
 
 <div align="center">
 
-**161 problems in. Numbers today, graphs tomorrow.**
+**167 solution files in. Numbers today, graphs tomorrow.**
 
 _Consistency over intensity. One problem at a time._ 💪
 
