@@ -52,6 +52,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 19 Nov 2026 | Arrays | 1 |
 | 20 Nov 2026 | Recursion | 8 |
 | 22 Nov 2026 | Searching and Sorting | 3 |
+| 02 Dec 2026 | Binary Tree | 1 |
 
 ---
 
@@ -177,7 +178,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 
 | Question | Description | 1st Revision | 2nd Revision | 3rd Revision |
 | --- | --- | :---: | :---: | :---: |
-| _No revisions logged yet_ | — | — | — | — |
+| Binary Tree Pruning (LeetCode 814) | Postorder DFS: prune both subtrees first, then remove a node if it is a zero-valued leaf | ✅ 02 Dec 2026 | — | — |
 
 ---
 
