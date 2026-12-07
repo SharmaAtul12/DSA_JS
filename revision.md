@@ -54,6 +54,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 22 Nov 2026 | Searching and Sorting | 3 |
 | 02 Dec 2026 | Binary Tree | 1 |
 | 06 Dec 2026 | Two Pointers & Sliding Window | 2 |
+| 07 Dec 2026 | Two Pointers & Sliding Window | 1 |
 
 ---
 
@@ -144,7 +145,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 
 | Question | Description | 1st Revision | 2nd Revision | 3rd Revision |
 | --- | --- | :---: | :---: | :---: |
-| Is Subsequence (LeetCode 392) | Two-pointer scan of `t`; advance `s` on match, check all of `s` consumed | ✅ 12 Oct 2026 | — | — |
+| Is Subsequence (LeetCode 392) | Two-pointer scan of `t`; advance `s` on match, check all of `s` consumed | ✅ 12 Oct 2026 | ✅ 07 Dec 2026 | — |
 | Find the Index of the First Occurrence in a String (LeetCode 28) | Slide a window over the haystack; compare each candidate substring against the needle | ✅ 12 Oct 2026 | — | — |
 | Two Sum (LeetCode 1) | HashMap of `value -> index`; for each number check if its complement was already seen | ✅ 14 Oct 2026 | ✅ 06 Dec 2026 | — |
 | Two Sum II - Input Array Is Sorted (LeetCode 167) | On the sorted array, move two pointers inward based on whether their sum is below or above the target; return 1-based indices | ✅ 06 Dec 2026 | — | — |
