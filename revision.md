@@ -57,6 +57,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 07 Dec 2026 | Two Pointers & Sliding Window | 2 |
 | 09 Dec 2026 | Two Pointers & Sliding Window | 1 |
 | 10 Dec 2026 | Two Pointers & Sliding Window | 1 |
+| 13 Dec 2026 | Two Pointers & Sliding Window | 1 |
 
 ---
 
@@ -153,6 +154,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | Two Sum II - Input Array Is Sorted (LeetCode 167) | On the sorted array, move two pointers inward based on whether their sum is below or above the target; return 1-based indices | ✅ 06 Dec 2026 | — | — |
 | Intersection of Two Linked Lists (LeetCode 160) | Revisited with a Set, multi-loop pointers, and a one-loop pointer reset to align the lists and find the intersection | ✅ 09 Dec 2026 | — | — |
 | Container With Most Water (LeetCode 11) | Two pointers at both ends; calculate area using the shorter height, then move that pointer inward to seek a larger area | ✅ 10 Dec 2026 | — | — |
+| 3Sum (LeetCode 15) | Sort the array, fix each first value, then use two pointers to find pairs summing to its negation while skipping duplicates | ✅ 13 Dec 2026 | — | — |
 
 ---
 
