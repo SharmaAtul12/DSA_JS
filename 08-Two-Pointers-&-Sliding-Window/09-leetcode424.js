@@ -86,3 +86,49 @@ var isWindowValid = function (map, k) {
     let finalCount = totalCount - maxCount;
     return (finalCount <= k)
 }
+
+//! Third Type of Solution During Revision : Just More Simplified and Clean Code with HashMap
+
+var characterReplacement = function (s, k) {
+    let n = s.length;
+    let map = {};
+    let maxValidWindow = 0;
+
+    let i = 0;
+    for (let j = 0; j < n; j++) {
+        if (map[s[j]]) {
+            map[s[j]] = map[s[j]] + 1;
+        }
+        else {
+            map[s[j]] = 1;
+        }
+
+        if (isWindowValid(map, k)) {
+            maxValidWindow = Math.max(maxValidWindow, j - i + 1)
+        }
+        else {
+            map[s[i]] = map[s[i]] - 1;
+            i = i + 1;
+        }
+    }
+
+    return maxValidWindow;
+};
+
+var isWindowValid = function (map, k) {
+    let mapValues = Object.values(map);
+    let maxCount = Math.max(...mapValues);
+
+    let totalCount = 0;
+    for (let i = 0; i < mapValues.length; i++) {
+        totalCount = totalCount + mapValues[i]
+    }
+
+    if (totalCount - maxCount <= k) {
+        return true
+    }
+    else {
+        return false
+    }
+
+}
