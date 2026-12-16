@@ -60,6 +60,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 13 Dec 2026 | Two Pointers & Sliding Window | 1 |
 | 14 Dec 2026 | Two Pointers & Sliding Window | 1 |
 | 15 Dec 2026 | Two Pointers & Sliding Window | 1 |
+| 16 Dec 2026 | Two Pointers & Sliding Window | 1 |
 
 ---
 
@@ -159,6 +160,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 3Sum (LeetCode 15) | Sort the array, fix each first value, then use two pointers to find pairs summing to its negation while skipping duplicates | ✅ 13 Dec 2026 | — | — |
 | Trapping Rain Water (LeetCode 42) | Build left/right maximum boundaries in separate passes, or compute both in one pass; sum `min(leftMax, rightMax) - height` at each index | ✅ 14 Dec 2026 | — | — |
 | Longest Substring Without Repeating Characters (LeetCode 3) | Sliding window with a character-to-last-index map; move the left boundary past a repeated character still inside the window | ✅ 15 Dec 2026 | — | — |
+| Longest Repeating Character Replacement (LeetCode 424) | Sliding window; track the most frequent character and shrink the window when replacements needed exceed `k` | ✅ 16 Dec 2026 | — | — |
 
 ---
 
