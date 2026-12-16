@@ -63,10 +63,10 @@ var characterReplacement = function (s, k) {
         if (isWindowValid(map, k)) {
             maxWindow = Math.max(maxWindow, j - i + 1)
             j++;
-            ++map[s.charCodeAt(j) - 65]; //! Incrementing the count of the character at index j in the map
+            ++map[s.charCodeAt(j) - 65]; //! Incrementing the count of the character at index j in the map Array
         }
         else {
-            --map[s.charCodeAt(i) - 65]; //! Decrementing the count of the character at index i in the map
+            --map[s.charCodeAt(i) - 65]; //! Decrementing the count of the character at index i in the map Array
             i++;
         }
     }
