@@ -62,6 +62,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | 15 Dec 2026 | Two Pointers & Sliding Window | 1 |
 | 16 Dec 2026 | Two Pointers & Sliding Window | 1 |
 | 17 Dec 2026 | Two Pointers & Sliding Window | 1 |
+| 18 Dec 2026 | Two Pointers & Sliding Window | 1 |
 
 ---
 
@@ -163,6 +164,7 @@ A revision means I **re-took the question** — read it fresh and solved it agai
 | Longest Substring Without Repeating Characters (LeetCode 3) | Sliding window with a character-to-last-index map; move the left boundary past a repeated character still inside the window | ✅ 15 Dec 2026 | — | — |
 | Longest Repeating Character Replacement (LeetCode 424) | Sliding window; track the most frequent character and shrink the window when replacements needed exceed `k` | ✅ 16 Dec 2026 | — | — |
 | Permutation in String (LeetCode 567) | Sliding window with character-frequency counts; compare each window of `s2` against the frequency of `s1` | ✅ 17 Dec 2026 | — | — |
+| Sliding Window Maximum (LeetCode 239) | Maintain a decreasing deque of indices; remove expired indices and smaller values to read each window maximum from the front | ✅ 18 Dec 2026 | — | — |
 
 ---
 
