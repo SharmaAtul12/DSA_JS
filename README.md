@@ -5,7 +5,7 @@
 **A structured, revision-friendly archive of my daily Data Structures & Algorithms practice — one problem at a time.**
 
 ![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-167-brightgreen)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-168-brightgreen)
 ![Modules](https://img.shields.io/badge/Topic%20Modules-15-blue)
 ![Streak](https://img.shields.io/badge/🔥%20Streak-100%20Days-orange)
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?logo=leetcode&logoColor=white)
@@ -32,8 +32,8 @@ Every folder is a **chapter**. Every file is a **problem I sat with, understood,
 | --- | --- |
 | 🗣️ Language | JavaScript |
 | 📚 Topic Modules | 15 |
-| 🧩 Folder Extras / Interview Sets | 21 nested + 14 standalone |
-| ✅ Solution Files | **167** |
+| 🧩 Folder Extras / Interview Sets | 22 nested + 14 standalone |
+| ✅ Solution Files | **168** |
 | 🌳 Deepest Topic | Trees (Binary Tree + BST) |
 | 🔥 Latest Milestone | **100-Day Streak** (7 Sep 2026) |
 | 🎯 Now Solving | Numbers → next up: Heaps |
@@ -154,9 +154,9 @@ Every snapshot below is a real checkpoint, saved in the [`Milestones/`](Mileston
 | 12 | Binary Tree | 20 | ✅ |
 | 13 | Binary Search Tree (BST) | 5 | ✅ |
 | 14 | Numbers | 1 | ✅ |
-| — | Nested chapter extras | 21 | ✅ |
+| — | Nested chapter extras | 22 | ✅ |
 | — | Extras | 14 | ✅ |
-| | **Total** | **167** | |
+| | **Total** | **168** | |
 
 ---
 
@@ -517,6 +517,7 @@ Nested extras:
 - [`01-leetcode2265.js`](12-BinaryTree/extras/01-leetcode2265.js) — Count Nodes Equal to Average of Subtree
 - [`02-leetcode958.js`](12-BinaryTree/extras/02-leetcode958.js) — Check Completeness of a Binary Tree
 - [`03-leetcode814.js`](12-BinaryTree/extras/03-leetcode814.js) — Binary Tree Pruning
+- [`05-leetcode1325.js`](12-BinaryTree/extras/05-leetcode1325.js) — Delete Leaves with a Given Value
 
 </details>
 
@@ -637,7 +638,7 @@ The roadmap ahead:
 
 <div align="center">
 
-**167 solution files in. Numbers today, graphs tomorrow.**
+**168 solution files in. Numbers today, graphs tomorrow.**
 
 _Consistency over intensity. One problem at a time._ 💪
 
