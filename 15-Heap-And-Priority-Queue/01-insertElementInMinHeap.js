@@ -12,7 +12,7 @@ class MinHeap {
     return (2 * i ) + 1
   }
 
-  getLeftChildIndex(i) {
+  getRightChildIndex(i) {
     return (2 * i ) + 2
   }
 
