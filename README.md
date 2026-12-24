@@ -5,8 +5,8 @@
 **A structured, revision-friendly archive of my daily Data Structures & Algorithms practice — one problem at a time.**
 
 ![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-169-brightgreen)
-![Modules](https://img.shields.io/badge/Topic%20Modules-15-blue)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-174-brightgreen)
+![Modules](https://img.shields.io/badge/Topic%20Modules-16-blue)
 ![Streak](https://img.shields.io/badge/🔥%20Streak-100%20Days-orange)
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?logo=leetcode&logoColor=white)
 
@@ -31,12 +31,12 @@ Every folder is a **chapter**. Every file is a **problem I sat with, understood,
 | Metric | Value |
 | --- | --- |
 | 🗣️ Language | JavaScript |
-| 📚 Topic Modules | 15 |
+| 📚 Topic Modules | 16 |
 | 🧩 Folder Extras / Interview Sets | 23 nested + 14 standalone |
-| ✅ Solution Files | **169** |
+| ✅ Solution Files | **174** |
 | 🌳 Deepest Topic | Trees (Binary Tree + BST) |
 | 🔥 Latest Milestone | **100-Day Streak** (7 Sep 2026) |
-| 🎯 Now Solving | Numbers → next up: Heaps |
+| 🎯 Now Solving | Heaps & Priority Queues |
 
 ---
 
@@ -55,9 +55,9 @@ Phase 4 ─ Reinforcement       Arrays Extra · Strings Extra · Interview & Pat
    │
 Phase 5 ─ Structures           Binary Tree · Binary Search Tree
    │
-Phase 6 ─ Numbers (current)   Number properties · digit techniques
+Phase 6 ─ Numbers             Number properties · digit techniques
    │
-Phase 7 ─ Next                Heaps · Graphs · Dynamic Programming
+Phase 7 ─ Structures          Heaps · Priority Queues (current) · Next: Graphs
 ```
 
 **Milestones along the way:**
@@ -129,7 +129,7 @@ Every snapshot below is a real checkpoint, saved in the [`Milestones/`](Mileston
 - [x] Binary Tree
 - [x] Binary Search Tree (BST)
 - [x] Numbers
-- [ ] 🔜 Heap / Priority Queue
+- [x] Heap / Priority Queue
 - [ ] 🔜 Graphs
 - [ ] 🔜 Dynamic Programming
 
@@ -154,9 +154,10 @@ Every snapshot below is a real checkpoint, saved in the [`Milestones/`](Mileston
 | 12 | Binary Tree | 20 | ✅ |
 | 13 | Binary Search Tree (BST) | 5 | ✅ |
 | 14 | Numbers | 1 | ✅ |
+| 15 | Heap / Priority Queue | 5 | ✅ |
 | — | Nested chapter extras | 23 | ✅ |
 | — | Extras | 14 | ✅ |
-| | **Total** | **169** | |
+| | **Total** | **174** | |
 
 ---
 
@@ -173,6 +174,7 @@ A quick map of the problem-solving tools this journey has built:
 - **DFS & Recursion** — tree depth/diameter, path sums, subtree checks
 - **Hashing / Frequency Maps** — anagrams, unique characters, grouping
 - **Prefix / Suffix Precompute** — running sums, stable-index scoring
+- **Heap / Priority Queue** — heapify up/down, heap sort, and max-priority dequeue
 
 ---
 
@@ -195,6 +197,7 @@ DSA_JS/
 ├── 12-BinaryTree/                    # Binary tree traversal + problems (+ flow notes)
 ├── 13-BinarySearchTree(BST)/         # Binary search tree problems
 ├── 14-Numbers/                        # Number properties and digit techniques
+├── 15-Heap-And-Priority-Queue/        # Heap operations, heap sort, and priority queues
 ├── Extras/                           # Miscellaneous solved problems
 ├── Milestones/                       # Milestone snapshots
 ├── DSA-Revision-Sheet.pdf            # Consolidated revision sheet
@@ -551,6 +554,22 @@ Folder: [`14-Numbers/`](14-Numbers/)
 </details>
 
 <details>
+<summary><b>🗂️ 15 · Heap and Priority Queue</b> — heap operations and priority queues &nbsp;·&nbsp; 5 implementations</summary>
+
+Folder: [`15-Heap-And-Priority-Queue/`](15-Heap-And-Priority-Queue/)
+**Focus:** min/max heap operations, heapify up/down, heap sort, and priority queue implementations.
+
+| # | File | Implementation |
+| --- | --- | --- |
+| 01 | `01-insertElementInMinHeap.js` | Insert an element into a Min Heap |
+| 02 | `02-deleteElementInMinHeap.js` | Delete the root from a Min Heap |
+| 03 | `03-HeapSort.js` | Heap Sort using a Max Heap |
+| 04 | `04-Priority-Queue-Using-Sorting.js` | Priority Queue implemented with sorting |
+| 05 | `05-Priority-Queue-Using-Heap.js` | Priority Queue implemented with a Max Heap |
+
+</details>
+
+<details>
 <summary><b>🧪 Extras</b> — off-path practice &nbsp;·&nbsp; 14 solved</summary>
 
 Folder: [`Extras/`](Extras/)
@@ -596,7 +615,7 @@ Most files include a small driver / sample call at the bottom, plus inline comme
 
 ## 🧭 How to Navigate
 
-1. **Pick a chapter** — folders are numbered in learning order (00 → 14), then `Extras/`.
+1. **Pick a chapter** — folders are numbered in learning order (00 → 15), then `Extras/`.
 2. **Read the file name** — prefixed with a solve-order number and the LeetCode problem ID.
 3. **Follow the comments** — most solutions explain the intuition, complexity, and edge cases inline.
 4. **Check the images** — `.png` / `.jpeg` files are hand-drawn notes, flow diagrams, or milestone snapshots.
@@ -631,7 +650,7 @@ It is intentionally separate from the README so the progress dashboard stays con
 
 The roadmap ahead:
 
-- **Heaps / Priority Queues** — top-K, scheduling, streaming medians
+- **Heaps / Priority Queues** — learned heap insertion/deletion, heap sort, and priority queue implementations
 - **Graphs** — BFS/DFS, topological sort, shortest paths, union-find
 - **Dynamic Programming** — memoization → tabulation, knapsack, sequences, grids
 
@@ -639,7 +658,7 @@ The roadmap ahead:
 
 <div align="center">
 
-**169 solution files in. Numbers today, graphs tomorrow.**
+**174 solution files in. Heaps learned, graphs next.**
 
 _Consistency over intensity. One problem at a time._ 💪
 
